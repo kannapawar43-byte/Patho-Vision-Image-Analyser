@@ -1,0 +1,32 @@
+{
+  "dataset": "Lung and Colon Cancer Histopathological Image Dataset (LC25000)",
+  "authors": "A. A. Borkowski, M. M. Bui, L. B. Thomas, C. P. Wilson, L. A. DeLand, S. M. Mastorides",
+  "paper": "https://arxiv.org/abs/1912.12142",
+  "distribution": "https://www.kaggle.com/datasets/javaidahmadwani/lc25000",
+  "retrieved_from": "https://www.kaggle.com/api/v1/datasets/download/javaidahmadwani/lc25000",
+  "archive_name": "LC25000.zip",
+  "archive_bytes": 1889714965,
+  "archive_sha256": "79ac5a72074d5d965772894097cbcddf89a12c078cbb916671235471a6921b48",
+  "project_examples_identical_to_source": {
+    "colonca1.jpeg": {
+      "archive_member": "lung_colon_image_set/Train and Validation Set/colon_aca/colonca1.jpeg",
+      "sha256": "6d13b03cbd15ab8e8ef50d85a910e677507e2303b8932436c5ea443ce99d595a"
+    },
+    "colonn5.jpeg": {
+      "archive_member": "lung_colon_image_set/Train and Validation Set/colon_n/colonn5.jpeg",
+      "sha256": "2078136cdd71ab72602755c0b105be3aa65c401cb61bc4c34171ebeefbdd7c03"
+    },
+    "lungaca12.jpeg": {
+      "archive_member": "lung_colon_image_set/Train and Validation Set/lung_aca/lungaca12.jpeg",
+      "sha256": "04038ced0ba7d0c876d43c31d1a746c62d678bbd9757ed0a0728f6631c6887fd"
+    },
+    "lungn15.jpeg": {
+      "archive_member": "lung_colon_image_set/Train and Validation Set/lung_n/lungn15.jpeg",
+      "sha256": "4d11d879542b4a4669905163ae3657f30c344df29d21bf5189809f4785ba17be"
+    },
+    "lungscc7.jpeg": {
+      "archive_member": "lung_colon_image_set/Train and Validation Set/lung_scc/lungscc7.jpeg",
+      "sha256": "83d991b809bdebb33eed2d76ec325ff8ed5fbacd6f8cbff21d7ebee3b77b82e6"
+    }
+  }
+}

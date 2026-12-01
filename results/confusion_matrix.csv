@@ -1,0 +1,6 @@
+actual / predicted,colon_aca,colon_n,lung_aca,lung_n,lung_scc
+colon_aca,471,27,0,0,0
+colon_n,8,491,0,0,0
+lung_aca,6,2,484,2,5
+lung_n,0,0,1,496,0
+lung_scc,4,0,63,0,429

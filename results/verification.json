@@ -1,0 +1,13 @@
+{
+  "model_sha256": "3a14eddbafd472b39f24459679f709061e08a4f7ffe15a1ada020d07d1920aeb",
+  "archive_sha256": "79ac5a72074d5d965772894097cbcddf89a12c078cbb916671235471a6921b48",
+  "manifest_sha256": "224d7e41fbd17765bad88ff619a7e154c4ef110d7a0ea9f45a9db719e0fc3fd5",
+  "images_reloaded_from_source": 2489,
+  "correct": 2371,
+  "accuracy": 0.952591402169546,
+  "confusion_matrix_matches": true,
+  "all_class_predictions_match": true,
+  "max_absolute_probability_difference": 0.0,
+  "exact_groups_shared_across_active_rows": 0,
+  "gradcam_examples": 5
+}

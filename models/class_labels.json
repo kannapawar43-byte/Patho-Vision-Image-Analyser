@@ -1,0 +1,21 @@
+{
+  "class_codes": [
+    "colon_aca",
+    "colon_n",
+    "lung_aca",
+    "lung_n",
+    "lung_scc"
+  ],
+  "display_labels": [
+    "Colon - adenocarcinoma",
+    "Colon - benign",
+    "Lung - adenocarcinoma",
+    "Lung - benign",
+    "Lung - squamous cell carcinoma"
+  ],
+  "image_size": [
+    64,
+    64
+  ],
+  "model_sha256": "3a14eddbafd472b39f24459679f709061e08a4f7ffe15a1ada020d07d1920aeb"
+}
